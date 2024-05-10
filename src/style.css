@@ -1,0 +1,16 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: "Calibri";
+  @apply text-sm;
+}
+
+.title-text {
+  @apply text-2xl font-bold;
+}
+
+.sub-title-text {
+  @apply text-base font-semibold;
+}

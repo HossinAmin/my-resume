@@ -1,0 +1,28 @@
+{
+  "frontendSkills": [
+    "HTML",
+    "CSS",
+    "SASS",
+    "Unocss",
+    "Tailwindcss",
+    "JavaScript ES7+",
+    "Typescript",
+    "React.js",
+    "Redux",
+    "Vue.js",
+    "Pinia",
+    "Nuxt.js",
+    "NaiveUI",
+    "Material-UI",
+    "Quasar"
+  ],
+  "databaseSkills": [
+    "Node.js",
+    "Express.js",
+    "MongoDB",
+    "Pocketbase",
+    "Firebase",
+    "SQL"
+  ],
+  "collaborationSkills": ["Git", "Github", "Gittea"]
+}

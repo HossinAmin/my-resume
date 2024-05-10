@@ -1,0 +1,32 @@
+[
+  {
+    "title": "Frontend Developer at Diverse",
+    "start_date": "jun 2022",
+    "details": [
+      "Developed and maintained user-facing features using Vue.js, React.js and Nuxt.js",
+      "Contributed to the enhancement of existing projects by maintaining and updating code.",
+      "Collaborated closely with UX/UI designers to translate wireframes and mockups into interactive web interfaces.",
+      "Integrated frontend components with backend APIs, utilizing technologies such as RESTful APIs and AJAX for dynamic content loading.",
+      "Mentored and guided three interns to attain the skill need to successfully staging their collaborative efforts to deliver stories within a production project."
+    ],
+    "logo": "diverse_logo.png"
+  },
+  {
+    "title": "Embedded Systems Trainee at Valeo",
+    "start_date": "jun 2022",
+    "details": "During my time as an Embedded Systems Trainee at Valeo, I gained valuable hands-on experience in working with embedded systems and automotive technology. This training allowed me to delve into the complexities of hardware-software integration and develop innovative solutions for automotive applications.",
+    "logo": "valeo_logo.svg.png"
+  },
+  {
+    "title": "Dell Competition Envision the Future for Graduation Projects",
+    "start_date": "jun 2022",
+    "details": "I achieved recognition for my outstanding work on a graduation project by being shortlisted in the prestigious ETF 2022 competition organized by Dell. My innovative approach and dedication to excellence helped me stand out among numerous participants, showcasing my ability to envision and create impactful projects.",
+    "logo": "dell_logo.png"
+  },
+  {
+    "title": "Optical Fiber Workshop from Egypt Telecom-WE",
+    "start_date": "jun 2022",
+    "details": "Participating in the Optical Fiber Workshop conducted by Egypt Telecom-WE, I received specialized training in optical communication technology. This workshop equipped me with practical knowledge and skills related to optical fiber deployment, maintenance, and troubleshooting, which are vital in the telecommunications industry.",
+    "logo": "we_logo.jpg"
+  }
+]

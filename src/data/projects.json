@@ -1,0 +1,10 @@
+[
+  {
+    "title": "Hands Talk",
+    "details": "A browser extension that uses AI to translate Sign Language for students with speech impairments in online classes. It uses computer vision to detect and recognize sign language hand gestures from their webcam and convert them to text like subtitles or voice."
+  },
+  {
+    "title": "Agile Cards Game",
+    "details": "Agile Cards is a dynamic web application designed to streamline the process of ranking agile stories for development teams. It makes project management a breeze with its user-friendly interface and interactive gameplay."
+  }
+]
