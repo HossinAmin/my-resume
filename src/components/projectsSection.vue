@@ -1,6 +1,7 @@
 <script setup>
 import projects from "../data/projects.json";
 </script>
+
 <template>
   <div>
     <h2 class="title-text">Projects</h2>

@@ -1,22 +1,5 @@
 <script setup>
-const aboutMe = [
-  {
-    key: "Current Position",
-    value: "Frontend Developer at Diverse Team",
-  },
-  {
-    key: "Education",
-    value: "Batchelors of Electronics & Communication Engineering",
-  },
-  {
-    key: "Graduation Project Grade",
-    value: "A",
-  },
-  {
-    key: "Military Service",
-    value: "Final exemption",
-  },
-];
+import aboutMe from "../data/aboutMe.json";
 </script>
 
 <template>
