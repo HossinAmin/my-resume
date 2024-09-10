@@ -1,7 +1,19 @@
 [
   {
+    "title": "Senior Vue.js Developer at 34ML",
+    "start_date": "Dec 2023",
+    "details": [
+      "Led the development of key features using Vue.js and Nuxt.js.",
+      "Implemented frontend solutions for a multi-tenant e-commerce SaaS platform, ensuring each tenant had a customizable and isolated user experience.",
+      "Reviewed code and set standards that led to cleaner, more efficient code across the team.",
+      "Improved SEO and page load times by optimizing Server-Side Rendering (SSR) techniques.",
+      "Worked closely with backend developers, product managers, and designers to create seamless user experiences."
+    ],
+    "logo": "34ML-Logo.png"
+  },
+  {
     "title": "Frontend Developer at Diverse",
-    "start_date": "jun 2022",
+    "start_date": "jun 2021",
     "details": [
       "Developed and maintained user-facing features using Vue.js, React.js and Nuxt.js",
       "Contributed to the enhancement of existing projects by maintaining and updating code.",
@@ -16,17 +28,5 @@
     "start_date": "jun 2022",
     "details": "During my time as an Embedded Systems Trainee at Valeo, I gained valuable hands-on experience in working with embedded systems and automotive technology. This training allowed me to delve into the complexities of hardware-software integration and develop innovative solutions for automotive applications.",
     "logo": "valeo_logo.svg.png"
-  },
-  {
-    "title": "Dell Competition Envision the Future for Graduation Projects",
-    "start_date": "jun 2022",
-    "details": "I achieved recognition for my outstanding work on a graduation project by being shortlisted in the prestigious ETF 2022 competition organized by Dell. My innovative approach and dedication to excellence helped me stand out among numerous participants, showcasing my ability to envision and create impactful projects.",
-    "logo": "dell_logo.png"
-  },
-  {
-    "title": "Optical Fiber Workshop from Egypt Telecom-WE",
-    "start_date": "jun 2022",
-    "details": "Participating in the Optical Fiber Workshop conducted by Egypt Telecom-WE, I received specialized training in optical communication technology. This workshop equipped me with practical knowledge and skills related to optical fiber deployment, maintenance, and troubleshooting, which are vital in the telecommunications industry.",
-    "logo": "we_logo.jpg"
   }
 ]

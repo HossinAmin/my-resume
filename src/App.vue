@@ -1,10 +1,10 @@
 <script setup>
-import aboutMeSection from "./components/aboutmeSection.vue";
-import contactsSection from "./components/contactsSection.vue";
-import workExpSection from "./components/workExpSection.vue";
-import skillsSection from "./components/skillsSection.vue";
-import activitiesHonors from "./components/ActivitiesHonors.vue";
-import projectsSection from "./components/projectsSection.vue";
+import AboutMeSection from "./components/AboutMeSection.vue";
+import ContactsSection from "./components/ContactsSection.vue";
+import WorkExpSection from "./components/WorkExpSection.vue";
+import SkillsSection from "./components/SkillsSection.vue";
+import ActivitiesHonors from "./components/ActivitiesHonors.vue";
+import ProjectsSection from "./components/ProjectsSection.vue";
 </script>
 
 <template>
