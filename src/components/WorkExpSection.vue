@@ -10,7 +10,10 @@ import workExp from "../data/workExperience.json";
         class="flex justify-between gap-2 items-center"
       >
         <div>
-          <h3 class="sub-title-text">{{ item.title }}</h3>
+          <div class="w-full flex justify-between text-xs">
+            <h3 class="sub-title-text">{{ item.title }}</h3>
+            <p>{{ item.start_date }} - {{ item.end_date }}</p>
+          </div>
           <!-- detail can be an array or a string -->
           <ul v-if="Array.isArray(item.details)" class="list-disc">
             <li v-for="detail in item.details" class="text-justify">

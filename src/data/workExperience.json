@@ -2,6 +2,7 @@
   {
     "title": "Senior Vue.js Developer at 34ML",
     "start_date": "Dec 2023",
+    "end_date": "Current",
     "details": [
       "Led the development of key features using Vue.js and Nuxt.js.",
       "Implemented frontend solutions for a multi-tenant e-commerce SaaS platform, ensuring each tenant had a customizable and isolated user experience.",
@@ -12,8 +13,16 @@
     "logo": "34ML-Logo.png"
   },
   {
+    "title": "Embedded Systems Trainee at Valeo",
+    "start_date": "Aug 2022",
+    "end_date": "Sep 2022",
+    "details": "During my time as an Embedded Systems Trainee at Valeo, I gained valuable hands-on experience in working with embedded systems and automotive technology. This training allowed me to delve into the complexities of hardware-software integration and develop innovative solutions for automotive applications.",
+    "logo": "valeo_logo.svg.png"
+  },
+  {
     "title": "Frontend Developer at Diverse",
-    "start_date": "jun 2021",
+    "start_date": "Jun 2021",
+    "end_date": "Dec 2023",
     "details": [
       "Developed and maintained user-facing features using Vue.js, React.js and Nuxt.js",
       "Contributed to the enhancement of existing projects by maintaining and updating code.",
@@ -22,11 +31,5 @@
       "Mentored and guided three interns to attain the skill need to successfully staging their collaborative efforts to deliver stories within a production project."
     ],
     "logo": "diverse_logo.png"
-  },
-  {
-    "title": "Embedded Systems Trainee at Valeo",
-    "start_date": "jun 2022",
-    "details": "During my time as an Embedded Systems Trainee at Valeo, I gained valuable hands-on experience in working with embedded systems and automotive technology. This training allowed me to delve into the complexities of hardware-software integration and develop innovative solutions for automotive applications.",
-    "logo": "valeo_logo.svg.png"
   }
 ]

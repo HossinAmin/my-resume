@@ -8,7 +8,7 @@ import ProjectsSection from "./components/ProjectsSection.vue";
 </script>
 
 <template>
-  <div class="flex flex-col justify-start gap-5 py-10 px-5 w-screen">
+  <div class="flex flex-col justify-start gap-4 py-10 px-5 w-screen">
     <!-- Name top section -->
     <div class="w-full">
       <h1 class="text-5xl text-center">Alhossin Amin</h1>
