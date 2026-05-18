@@ -1,5 +1,9 @@
 [
   {
+    "title": "ZAG Gallery",
+    "details": "A complete rebuild of ZAG Gallery's website as a living archive and digital hub for collectors, institutions, and press. Built with Nuxt.js (SSR) on a Laravel + Filament CMS backend, the platform centralizes artists, exhibitions, artworks, and press materials with multilingual (EN/AR) support, advanced filtering, SEO-preserving migration, and WhatsApp/form inquiries."
+  },
+  {
     "title": "HBM",
     "details": "A no-code platform that enables users to create native mobile apps and websites for e-commerce businesses. HBM allows businesses to build and scale their online stores without coding, offering features like multi-lingual support, seamless integration, and rapid deployment, all while enhancing user engagement and driving higher conversion rates."
   },
