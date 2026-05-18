@@ -1,0 +1,24 @@
+[
+  {
+    "title": "vue3-zoomer",
+    "link": "https://vue3-zoomer.vuedoo.org/",
+    "status": "Published",
+    "highlights": [
+      "63K+ total downloads",
+      "Accepted into the Vue.js Partnership Program"
+    ],
+    "details": "A lightweight Vue 3 zoom and pan component for images and arbitrary content, with smooth gestures, configurable bounds, and a minimal API designed to drop into any project."
+  },
+  {
+    "title": "vue-printables",
+    "link": "https://vue-printables.vuedoo.org/",
+    "status": "Published",
+    "details": "A Vue 3 library that makes printing specific page regions effortless — wrap content in a printable component and trigger crisp, isolated print output without fighting the browser's default print stylesheet."
+  },
+  {
+    "title": "vue-swiper",
+    "link": null,
+    "status": "In Progress",
+    "details": "An upcoming Vue 3 swiper/carousel library focused on a small footprint, accessible defaults, and a composable API — currently in active development."
+  }
+]

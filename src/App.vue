@@ -5,6 +5,7 @@ import WorkExpSection from "./components/WorkExpSection.vue";
 import SkillsSection from "./components/SkillsSection.vue";
 import ActivitiesHonors from "./components/ActivitiesHonors.vue";
 import ProjectsSection from "./components/ProjectsSection.vue";
+import OpenSourceSection from "./components/OpenSourceSection.vue";
 </script>
 
 <template>
@@ -27,6 +28,8 @@ import ProjectsSection from "./components/ProjectsSection.vue";
     <!-- Education -->
     <!-- Projects -->
     <projects-section />
+    <!-- Open Source -->
+    <open-source-section />
     <!-- Honories and Activities -->
     <activitiesHonors />
   </div>
