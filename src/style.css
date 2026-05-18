@@ -4,7 +4,7 @@
 
 body {
   font-family: "Calibri";
-  @apply text-sm leading-relaxed text-gray-800;
+  @apply text-sm leading-snug text-gray-800;
 }
 
 .title-text {
@@ -17,4 +17,17 @@ body {
 
 .meta-text {
   @apply text-xs italic text-gray-500 font-medium;
+}
+
+/* A4 page simulation: each .page wrapper is constrained to A4 size on screen.
+   The .page-break element separates pages on screen and forces a print break. */
+.page-break {
+  break-before: page;
+  page-break-before: always;
+  height: 0;
+}
+
+@page {
+  size: A4;
+  margin: 0;
 }

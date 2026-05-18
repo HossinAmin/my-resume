@@ -1,7 +1,10 @@
 <script setup>
 const activitiesHonors = [
-  "Qualified for the semifinal stage in  Dell ETF 2022",
-  "Recommended for the Students' Union",
+  "One of my open source libraries gained enough traction in the Vue ecosystem to attract sponsorship offers from official Vue.js partners (BitterBrains — Certificates.dev, VueSchool).",
+  "Attended a leadership course with Dr. Moustafa El-Gendy from ForwardCD.",
+  "Helped organize and coordinate a sports event for special needs children with ASCC student activities.",
+  "Qualified for the semifinal stage in Dell ETF 2022.",
+  "Recommended for the Students' Union.",
 ];
 </script>
 
