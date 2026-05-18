@@ -1,8 +1,21 @@
 [
   {
-    "title": "Senior Vue.js Developer at 34ML",
-    "start_date": "Dec 2023",
+    "title": "Frontend Function Owner at 34ML",
+    "start_date": "Jan 2025",
     "end_date": "Current",
+    "details": [
+      "Own the frontend function across the company, defining technical direction, standards, and best practices for all frontend engineers.",
+      "Lead hiring, onboarding, and growth plans for frontend engineers, including conducting technical interviews and performance reviews.",
+      "Establish and maintain shared tooling, component libraries, and architectural patterns to accelerate delivery across projects.",
+      "Partner with engineering managers and product leadership to align frontend capacity, priorities, and roadmaps across multiple teams.",
+      "Mentor senior and mid-level frontend developers, fostering a culture of code quality, knowledge sharing, and continuous improvement."
+    ],
+    "logo": "34ML-Logo.png"
+  },
+  {
+    "title": "Vue.js Developer at 34ML",
+    "start_date": "Dec 2023",
+    "end_date": "Dec 2024",
     "details": [
       "Led the development of key features using Vue.js and Nuxt.js.",
       "Implemented frontend solutions for a multi-tenant e-commerce SaaS platform, ensuring each tenant had a customizable and isolated user experience.",
