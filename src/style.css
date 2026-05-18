@@ -4,13 +4,17 @@
 
 body {
   font-family: "Calibri";
-  @apply text-sm;
+  @apply text-sm leading-relaxed text-gray-800;
 }
 
 .title-text {
-  @apply text-2xl font-bold;
+  @apply text-xl font-bold uppercase tracking-wider text-gray-900 border-b border-gray-300 pb-1 mb-2;
 }
 
 .sub-title-text {
-  @apply text-base font-semibold;
+  @apply text-base font-semibold text-gray-900 tracking-tight;
+}
+
+.meta-text {
+  @apply text-xs italic text-gray-500 font-medium;
 }
