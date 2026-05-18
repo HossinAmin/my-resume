@@ -5,7 +5,11 @@
   },
   {
     "title": "HBM",
-    "details": "A no-code platform that enables users to create native mobile apps and websites for e-commerce businesses. HBM allows businesses to build and scale their online stores without coding, offering features like multi-lingual support, seamless integration, and rapid deployment, all while enhancing user engagement and driving higher conversion rates."
+    "details": "A no-code platform that lets e-commerce businesses launch and scale fully branded online stores without writing code. Built as a multi-tenant Nuxt storefront powered by a custom atomic design system, where each tenant's look and components are driven by an \"atomic profile\" of design tokens — enabling rapid deployment, live design previews through an in-house tenant builder, multilingual support, and a unique storefront per tenant from a shared codebase."
+  },
+  {
+    "title": "E-commerce Lead Generator",
+    "details": "An AI-powered sales tool built to accelerate HBM lead conversion. The tool scrapes a prospect's existing online store, extracts their branding, products, and content, and automatically spins up a tailored HBM demo instance that mirrors their business — giving the sales team a ready-to-show, personalized preview that turns cold outreach into compelling demos."
   },
   {
     "title": "Agile Cards Game",

@@ -4,11 +4,11 @@
     "start_date": "Jan 2025",
     "end_date": "Current",
     "details": [
-      "Own the frontend function across the company, defining technical direction, standards, and best practices for all frontend engineers.",
-      "Lead hiring, onboarding, and growth plans for frontend engineers, including conducting technical interviews and performance reviews.",
-      "Establish and maintain shared tooling, component libraries, and architectural patterns to accelerate delivery across projects.",
-      "Partner with engineering managers and product leadership to align frontend capacity, priorities, and roadmaps across multiple teams.",
-      "Mentor senior and mid-level frontend developers, fostering a culture of code quality, knowledge sharing, and continuous improvement."
+      "Own the frontend function company-wide: technical direction, standards, and best practices.",
+      "Lead frontend hiring, interviews, onboarding, and growth plans.",
+      "Maintain shared tooling and component libraries to accelerate delivery across projects.",
+      "Partner with EMs and product leadership to align frontend capacity and roadmaps.",
+      "Mentor senior and mid-level frontend developers."
     ],
     "logo": "34ML-Logo.png"
   },
@@ -17,11 +17,10 @@
     "start_date": "Dec 2023",
     "end_date": "Dec 2024",
     "details": [
-      "Led the development of key features using Vue.js and Nuxt.js.",
-      "Implemented frontend solutions for a multi-tenant e-commerce SaaS platform, ensuring each tenant had a customizable and isolated user experience.",
-      "Reviewed code and set standards that led to cleaner, more efficient code across the team.",
-      "Improved SEO and page load times by optimizing Server-Side Rendering (SSR) techniques.",
-      "Worked closely with backend developers, product managers, and designers to create seamless user experiences."
+      "Led key feature development with Vue.js and Nuxt.js.",
+      "Built frontend for a multi-tenant e-commerce SaaS with isolated, customizable tenant experiences.",
+      "Set code standards and reviewed PRs to raise team-wide code quality.",
+      "Improved SEO and page load times through SSR optimization."
     ],
     "logo": "34ML-Logo.png"
   },
@@ -29,7 +28,7 @@
     "title": "Embedded Systems Trainee at Valeo",
     "start_date": "Aug 2022",
     "end_date": "Sep 2022",
-    "details": "During my time as an Embedded Systems Trainee at Valeo, I gained valuable hands-on experience in working with embedded systems and automotive technology. This training allowed me to delve into the complexities of hardware-software integration and develop innovative solutions for automotive applications.",
+    "details": "Hands-on training in embedded systems and automotive hardware-software integration.",
     "logo": "valeo_logo.svg.png"
   },
   {
@@ -37,11 +36,10 @@
     "start_date": "Jun 2021",
     "end_date": "Dec 2023",
     "details": [
-      "Developed and maintained user-facing features using Vue.js, React.js and Nuxt.js",
-      "Contributed to the enhancement of existing projects by maintaining and updating code.",
-      "Collaborated closely with UX/UI designers to translate wireframes and mockups into interactive web interfaces.",
-      "Integrated frontend components with backend APIs, utilizing technologies such as RESTful APIs and AJAX for dynamic content loading.",
-      "Mentored and guided three interns to attain the skill need to successfully staging their collaborative efforts to deliver stories within a production project."
+      "Built and maintained user-facing features with Vue.js, React.js, and Nuxt.js.",
+      "Translated UX/UI designs into interactive, production-ready web interfaces.",
+      "Integrated frontend with backend services via REST APIs.",
+      "Mentored three interns through their first production deliveries."
     ],
     "logo": "diverse_logo.png"
   }
