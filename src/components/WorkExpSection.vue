@@ -17,7 +17,7 @@ import workExp from "../data/workExperience.json";
             </p>
           </div>
           <!-- detail can be an array or a string -->
-          <ul v-if="Array.isArray(item.details)" class="list-disc">
+          <ul v-if="Array.isArray(item.details)" class="list-disc pl-5">
             <li v-for="detail in item.details" class="text-justify">
               {{ detail }}
             </li>

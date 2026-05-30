@@ -22,7 +22,9 @@ import openSource from "../data/openSource.json";
         </div>
         <p class="text-justify">{{ item.details }}</p>
         <ul v-if="item.highlights" class="list-disc pl-5">
-          <li v-for="highlight in item.highlights">{{ highlight }}</li>
+          <li v-for="highlight in item.highlights">
+            {{ highlight }}
+          </li>
         </ul>
       </div>
     </div>

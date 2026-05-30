@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import skills from "../data/skills.json";
-const { frontendSkills, backendSkills, collaborationSkills } = skills;
+const { frontendSkills, backendSkills, testingSkills, collaborationSkills } =
+  skills;
 </script>
 
 <template>
@@ -19,6 +20,14 @@ const { frontendSkills, backendSkills, collaborationSkills } = skills;
         <p class="sub-title-text">Backend:</p>
         <p class="w-full">
           <span class="skills-list text-sm" v-for="skill in backendSkills">
+            {{ skill }}
+          </span>
+        </p>
+      </div>
+      <div>
+        <p class="sub-title-text">Testing:</p>
+        <p class="w-full">
+          <span class="skills-list text-sm" v-for="skill in testingSkills">
             {{ skill }}
           </span>
         </p>

@@ -3,26 +3,32 @@
     "HTML",
     "CSS",
     "SASS",
-    "Unocss",
     "Tailwindcss",
+    "Unocss",
     "JavaScript ES7+",
     "Typescript",
+    "Vue.js",
+    "Nuxt.js",
+    "Pinia",
+    "Vuex",
+    "Quasar",
+    "NaiveUI",
     "React.js",
     "Redux",
-    "Vue.js",
-    "Pinia",
-    "Nuxt.js",
-    "NaiveUI",
-    "Material-UI",
-    "Quasar"
+    "Material-UI"
   ],
   "backendSkills": [
     "Node.js",
     "Express.js",
+    "REST APIs",
+    "JWT",
+    "OAuth",
+    "PostgreSQL",
+    "MySQL",
     "MongoDB",
     "Pocketbase",
-    "Firebase",
-    "SQL"
+    "Firebase"
   ],
+  "testingSkills": ["Jest", "Cypress", "Vitest", "Playwright"],
   "collaborationSkills": ["Git", "Github", "Gittea"]
 }
