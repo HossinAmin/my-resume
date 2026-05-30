@@ -9,7 +9,7 @@ import workExp from "../data/workExperience.json";
         v-for="item in workExp"
         class="flex justify-between gap-2 items-center"
       >
-        <div>
+        <div class="grow">
           <div class="w-full flex justify-between items-baseline gap-2">
             <h3 class="sub-title-text">{{ item.title }}</h3>
             <p class="meta-text whitespace-nowrap">
@@ -24,7 +24,7 @@ import workExp from "../data/workExperience.json";
           </ul>
           <p v-else class="text-justify">{{ item.details }}</p>
         </div>
-        <img class="w-14" :src="item.logo" alt="company logo" />
+        <img v-if="item.logo" class="w-14" :src="item.logo" alt="company logo" />
       </div>
     </div>
   </div>
