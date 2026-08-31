@@ -13,21 +13,36 @@
     "Vuex",
     "Quasar",
     "NaiveUI",
+    "Nuxt UI",
     "React.js",
     "Redux",
-    "Material-UI"
+    "Material-UI",
+    "PWA",
+    "SEO",
+    "SSR",
+    "Zod",
+    "Vite",
+    "Webpack",
+    "Multi-tenant Architecture",
+    "Internationalization (i18n)",
+    "NPM Package Authoring",
+    "Accessibility (a11y)"
   ],
   "backendSkills": [
     "Node.js",
     "Express.js",
+    "PHP",
+    "Laravel",
     "REST APIs",
     "JWT",
     "OAuth",
+    "WebAuthn/Passkeys",
     "PostgreSQL",
     "MySQL",
     "MongoDB",
     "Pocketbase",
-    "Firebase"
+    "Firebase",
+    "Laravel Reverb"
   ],
   "testingSkills": ["Jest", "Cypress", "Vitest", "Playwright"],
   "collaborationSkills": ["Git", "Github", "Gittea"]
