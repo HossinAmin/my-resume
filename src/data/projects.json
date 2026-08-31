@@ -1,5 +1,9 @@
 [
   {
+    "title": "New Avenue",
+    "details": "An internal real estate ERP built end-to-end with Laravel and Nuxt, with CRM as one module alongside property/project inventory and HR. Permission-scoped dashboards give each employee a personal work queue and surface exceptions needing attention, with field- and resource-level access control shaping what every role can see or do. Adds secure sign-in with passkeys and authenticator-app verification, real-time notifications, and an installable PWA experience."
+  },
+  {
     "title": "ZAG Gallery",
     "details": "A complete rebuild of ZAG Gallery's website as a living archive and digital hub for collectors, institutions, and press. Built with Nuxt.js (SSR) on a Laravel + Filament CMS backend, the platform centralizes artists, exhibitions, artworks, and press materials with multilingual (EN/AR) support, advanced filtering, SEO-preserving migration, and WhatsApp/form inquiries."
   },
