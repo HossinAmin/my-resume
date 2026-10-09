@@ -2,9 +2,9 @@
 import workExp from "../data/workExperience.json";
 </script>
 <template>
-  <div>
+  <section class="resume-section">
     <h2 class="title-text">Work Experience:</h2>
-    <div class="flex flex-col gap-5">
+    <div class="content-stack">
       <div
         v-for="item in workExp"
         class="flex justify-between gap-2 items-center"
@@ -27,5 +27,5 @@ import workExp from "../data/workExperience.json";
         <img v-if="item.logo" class="w-14" :src="item.logo" alt="company logo" />
       </div>
     </div>
-  </div>
+  </section>
 </template>

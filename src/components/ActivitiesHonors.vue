@@ -9,10 +9,10 @@ const activitiesHonors = [
 </script>
 
 <template>
-  <div>
+  <section class="resume-section">
     <h2 class="title-text">Activities & Honors:</h2>
-    <ul class="list-disc">
+    <ul class="content-stack list-disc pl-5">
       <li v-for="item in activitiesHonors">{{ item }}</li>
     </ul>
-  </div>
+  </section>
 </template>

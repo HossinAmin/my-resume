@@ -5,9 +5,9 @@ const { frontendSkills, backendSkills, testingSkills, collaborationSkills } =
 </script>
 
 <template>
-  <div>
+  <section class="resume-section">
     <h2 class="title-text">Skills</h2>
-    <div class="flex flex-col gap-2">
+    <div class="content-stack">
       <div>
         <p class="sub-title-text">Frontend:</p>
         <p class="w-full">
@@ -44,7 +44,7 @@ const { frontendSkills, backendSkills, testingSkills, collaborationSkills } =
         </p>
       </div>
     </div>
-  </div>
+  </section>
 </template>
 
 <style scoped>

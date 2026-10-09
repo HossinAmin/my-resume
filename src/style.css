@@ -4,11 +4,19 @@
 
 body {
   font-family: "Calibri";
-  @apply text-sm leading-snug text-gray-800;
+  @apply text-sm leading-tight text-gray-800;
+}
+
+.resume-section {
+  @apply flex flex-col gap-1;
+}
+
+.content-stack {
+  @apply flex flex-col gap-1;
 }
 
 .title-text {
-  @apply text-xl font-bold uppercase tracking-wider text-gray-900 border-b border-gray-300 pb-1 mb-2;
+  @apply text-xl leading-tight font-bold uppercase tracking-wider text-gray-900 border-b border-gray-300 pb-0.5;
 }
 
 .sub-title-text {

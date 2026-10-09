@@ -3,9 +3,9 @@ import openSource from "../data/openSource.json";
 </script>
 
 <template>
-  <div>
+  <section class="resume-section">
     <h2 class="title-text">Open Source</h2>
-    <div class="flex flex-col gap-2">
+    <div class="content-stack">
       <div v-for="item in openSource">
         <div class="flex items-baseline gap-2">
           <a
@@ -28,5 +28,5 @@ import openSource from "../data/openSource.json";
         </ul>
       </div>
     </div>
-  </div>
+  </section>
 </template>
